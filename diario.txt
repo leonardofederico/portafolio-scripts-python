@@ -1,0 +1,2 @@
+[2026-01-01 23:51:29.461080] hoy es 1 de enero y este es mi primer script
+[2026-01-01 23:52:45.518872] esta es mi segunda nota para ver como se guardan 

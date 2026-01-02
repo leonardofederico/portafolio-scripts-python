@@ -26,3 +26,5 @@ Bienvenido a mi colección de scripts. Aquí encontrarás herramientas de automa
 
 ---
 *Desarrollado por Leonardo Federico - Estudiante de Lic. en Sistemas*
+
+*Actualizado desde mi PC local con Ubuntu*
